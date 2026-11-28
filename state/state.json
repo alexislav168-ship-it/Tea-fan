@@ -658,12 +658,12 @@
    "title": "Cha Zhi Ji – Auspicious: Traditionally-Processed Liu Bao Tea (2000s) | Malaysian Aged, Thick & Bold",
    "variants": {
     "47516223340836": {
-     "available": true,
+     "available": false,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "90.00",
-     "qty": 3,
-     "status": "low_stock",
-     "stock_text": "Low stock: 3 left",
+     "qty": 0,
+     "status": "out_of_stock",
+     "stock_text": "Out of stock",
      "title": "Box (150g)"
     }
    }
