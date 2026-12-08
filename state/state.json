@@ -180,9 +180,9 @@
      "available": true,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "48.00",
-     "qty": 2,
+     "qty": 1,
      "status": "low_stock",
-     "stock_text": "Low stock: 2 left",
+     "stock_text": "Low stock: 1 left",
      "title": "Box (75g)"
     }
    }
@@ -1012,9 +1012,9 @@
      "available": true,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "50.00",
-     "qty": 3,
+     "qty": 2,
      "status": "low_stock",
-     "stock_text": "Low stock: 3 left",
+     "stock_text": "Low stock: 2 left",
      "title": "Box (75g)"
     }
    }
