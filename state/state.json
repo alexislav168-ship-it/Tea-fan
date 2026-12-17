@@ -642,12 +642,12 @@
    "title": "Cha Zhi Ji – Ma Bao: Areca Nut Aged Liu Bao Tea (1990s) | Malaysian Vault Collection",
    "variants": {
     "47516189425956": {
-     "available": true,
+     "available": false,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "199.00",
-     "qty": 1,
-     "status": "low_stock",
-     "stock_text": "Low stock: 1 left",
+     "qty": 0,
+     "status": "out_of_stock",
+     "stock_text": "Out of stock",
      "title": "Bag (150g)"
     }
    }
