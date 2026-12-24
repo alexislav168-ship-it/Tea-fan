@@ -629,9 +629,9 @@
      "available": true,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "471.00",
-     "qty": 5,
+     "qty": 4,
      "status": "low_stock",
-     "stock_text": "Low stock: 5 left",
+     "stock_text": "Low stock: 4 left",
      "title": "Box (150g)"
     }
    }
@@ -677,9 +677,9 @@
      "available": true,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "324.00",
-     "qty": 3,
+     "qty": 2,
      "status": "low_stock",
-     "stock_text": "Low stock: 3 left",
+     "stock_text": "Low stock: 2 left",
      "title": "Box (150g)"
     }
    }
@@ -690,12 +690,12 @@
    "title": "Cha Zhi Ji – Jubilee: Traditionally-Processed Liu Bao Tea (2010s) | Malaysian Aged",
    "variants": {
     "47516105474340": {
-     "available": true,
+     "available": false,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "47.00",
-     "qty": 1,
-     "status": "low_stock",
-     "stock_text": "Low stock: 1 left",
+     "qty": 0,
+     "status": "out_of_stock",
+     "stock_text": "Out of stock",
      "title": "Box (150g)"
     }
    }
@@ -709,9 +709,9 @@
      "available": true,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "236.00",
-     "qty": 5,
+     "qty": 4,
      "status": "low_stock",
-     "stock_text": "Low stock: 5 left",
+     "stock_text": "Low stock: 4 left",
      "title": "Box (150g)"
     }
    }
@@ -725,9 +725,9 @@
      "available": true,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "45.00",
-     "qty": 4,
+     "qty": 3,
      "status": "low_stock",
-     "stock_text": "Low stock: 4 left",
+     "stock_text": "Low stock: 3 left",
      "title": "Box (150g)"
     }
    }
@@ -1183,9 +1183,9 @@
      "available": true,
      "first_seen": "2026-11-15T18:35:09Z",
      "price": "2015.00",
-     "qty": 3,
+     "qty": 2,
      "status": "low_stock",
-     "stock_text": "Low stock: 3 left",
+     "stock_text": "Low stock: 2 left",
      "title": "1970s / Bag (1kg)"
     }
    }
